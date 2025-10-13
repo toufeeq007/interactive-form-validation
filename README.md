@@ -1,2 +1,50 @@
-# interactive-form-validation
-Interactive Form Validation is a responsive web form project built with HTML, CSS, and JavaScript. It features real-time validation, password strength meter, dynamic error messages, tooltips, and accessibility support. Designed for easy deployment on platforms like Netlify and Vercel. Ideal for learning modern frontend validation.
+# Interactive Form Validation
+
+A fully responsive and accessible registration form built with HTML, CSS, and vanilla JavaScript, featuring real-time validation and a modern user interface.
+
+
+*(You can add a screenshot of your project here. For example: `![Form Demo](screenshot.png)`)*
+
+---
+
+### ✨ Features
+
+-   **Real-Time Validation:** Instant feedback as you type.
+-   **Password Strength Meter:** Visual guide for creating secure passwords.
+-   **Password Visibility Toggle:** Show/hide password to avoid errors.
+-   **Form Completion Progress Bar:** Track your progress towards completion.
+-   **Accessible UI:** ARIA attributes ensure usability for all users.
+-   **Conditional Submission:** "Create Account" button is enabled only when all fields are valid.
+-   **Success Modal:** Clear confirmation upon successful registration.
+
+---
+
+### 🚀 Live Demo
+
+You can view a live demo of the project here: **[https://toufeeq007.github.io/interactive-form/](https://toufeeq007.github.io/interactive-form/)**
+
+*(Note: You will need to enable GitHub Pages in your repository settings for this link to work.)*
+
+---
+
+### 🛠️ Getting Started
+
+To run this project locally, no special tools are required. Just follow these simple steps:
+
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/toufeeq007/interactive-form.git](https://github.com/toufeeq007/interactive-form.git)
+    ```
+2.  **Navigate to the project directory:**
+    ```bash
+    cd interactive-form
+    ```
+3.  **Open the `index.html` file in your browser.**
+
+---
+
+### 💻 Technologies Used
+
+-   **HTML5**
+-   **CSS3**
+-   **JavaScript (ES6+)**
