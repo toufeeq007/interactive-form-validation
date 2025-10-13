@@ -22,7 +22,7 @@ A fully responsive and accessible registration form built with HTML, CSS, and va
 
 ### 🚀 Live Demo
 
-You can view a live demo of the project here: **[https://toufeeq007.github.io/interactive-form/](https://toufeeq007.github.io/interactive-form/)**
+You can view a live demo of the project here: **[https://toufeeq007.github.io/interactive-form/](https://stirring-daifuku-04441a.netlify.app/)**
 
 *(Note: You will need to enable GitHub Pages in your repository settings for this link to work.)*
 
