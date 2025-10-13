@@ -3,7 +3,8 @@
 A fully responsive and accessible registration form built with HTML, CSS, and vanilla JavaScript, featuring real-time validation and a modern user interface.
 
 
-*(You can add a screenshot of your project here. For example: `![Form Demo](screenshot.png)`)*
+<img width="975" height="441" alt="image" src="https://github.com/user-attachments/assets/8da38160-97c8-4dea-96a1-bf0c7603782b" />
+
 
 ---
 
